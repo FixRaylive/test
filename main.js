@@ -1,10 +1,17 @@
+//Константы объектов
 const newElement=document.createElement("p");
 newElement.textContent = "How are you?";
 const container=document.getElementById("container");
+const button =document.createElement("button");
+button.textContent = "Okay!";
+
+
+//Добавление в контейнер
 container.appendChild(newElement);
-const list = document.getElementById("listM");
-for(let i=1; i<=3; i++) {
-    const listItem = document.createElement("li");
-    listItem.textContent=`•${i}`;
-    list.appendChild(listItem);
-}
+container.appendChild(button);
+
+
+//Кнопка
+button.addEventListener("click", function() {
+    alert("Very good!");
+});
